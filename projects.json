@@ -12937,9 +12937,12 @@
           "location_id": "C9",
           "x_coordinate": 13,
           "y_coordinate": 3,
-          "node_hostname": "",
+          "node_hostname": "Oh its warm",
           "mac_addr": "",
-          "assigned_node": null
+          "assigned_node": {
+            "hostname": "Oh its warm",
+            "mac_addr": ""
+          }
         },
         {
           "location_id": "C10",
@@ -13254,7 +13257,7 @@
           "assigned_node": null
         }
       ],
-      "lastEdited": "2026-12-07T03:19:41.049Z"
+      "lastEdited": "2026-12-07T03:19:56.725Z"
     },
     {
       "id": "proj_1787843867160",
